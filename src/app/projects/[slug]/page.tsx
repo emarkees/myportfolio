@@ -2,7 +2,7 @@ import { getProjectBySlug, getAllProjects } from '@/lib/mdx';
 import { notFound } from 'next/navigation';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import Link from 'next/link';
-import { ArrowLeft, PlayCircle, ExternalLink, FileText, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft, PlayCircle, FileText, ArrowUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { GithubIcon } from '@/components/ui/icons';
 import { ResultsGrid } from '@/components/mdx/ResultsGrid';
@@ -16,10 +16,8 @@ export async function generateStaticParams() {
   }));
 }
 
-// Using type any for Next.js App Router params which is slightly tricky with strict typing
-export default async function ProjectCaseStudy(props: any) {
-  // Fix Next.js 15+ App Router prop promise
-  const params = await Promise.resolve(props.params);
+export default async function ProjectCaseStudy(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const project = await getProjectBySlug(params.slug);
   
   if (!project) {
@@ -40,7 +38,7 @@ export default async function ProjectCaseStudy(props: any) {
 
             {/* Case Study Header */}
             <div className="border-b border-border pb-12 mb-16">
-              <div className="font-mono text-[11px] font-medium text-accent tracking-[0.12em] uppercase mb-4">// case study</div>
+              <div className="font-mono text-[11px] font-medium text-accent tracking-[0.12em] uppercase mb-4">{"// case study"}</div>
               <h1 className="text-4xl md:text-5xl font-extrabold text-foreground tracking-tight leading-tight mb-4">{fm.title}</h1>
               <div className="font-mono text-sm text-muted-foreground tracking-[0.04em] mb-7">{fm.description}</div>
               
@@ -104,7 +102,7 @@ export default async function ProjectCaseStudy(props: any) {
                   <div className="font-mono text-xs font-medium text-green-500 tracking-[0.06em] mb-1">AVAILABLE FOR HIRE</div>
                   <div className="text-sm text-muted-foreground mb-4">Looking for a Cloud Architect or Senior Full-Stack Engineer?</div>
                   <Button  className="w-full bg-green-500 hover:bg-green-600 text-background font-mono text-xs uppercase tracking-wider">
-                    <Link href="/#contact">Let's Talk</Link>
+                    <Link href="/#contact">Let&apos;s Talk</Link>
                   </Button>
                 </div>
 

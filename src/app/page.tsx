@@ -1,10 +1,7 @@
 import Link from "next/link";
-import { FolderOpen, Download, ArrowRight, Mail, ChevronDown, Send, ArrowUpRight } from "lucide-react";
+import { FolderOpen, Download, ArrowRight, Mail, ArrowUpRight } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/icons";
-import { Button, buttonVariants } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
+import { buttonVariants } from "@/components/ui/button";
 import { FadeUp } from "@/components/ui/fade-up";
 import { ContactForm } from "@/components/contact-form";
 import { getAllProjects } from "@/lib/mdx";
@@ -43,7 +40,7 @@ export default async function Home() {
               <div className="font-mono text-xs font-medium text-accent tracking-[0.1em] uppercase">Full-Stack · Cloud · DevOps</div>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold leading-[1.08] tracking-tight mb-6">
-              <span className="block">Hi, I'm</span>
+              <span className="block">Hi, I&apos;m</span>
               <span className="block">{info.name.split(' ')[0]} <span className="text-primary">{info.name.split(' ')[1]}.</span></span>
             </h1>
             <div className="font-mono text-sm text-primary tracking-wide mb-8">
@@ -62,8 +59,8 @@ export default async function Home() {
               <Link href="/projects" className="inline-flex h-10 w-full sm:w-auto items-center justify-center gap-2 rounded-lg bg-accent px-6 text-sm font-medium text-background transition-all hover:bg-accent/90">
                 <FolderOpen className="w-4 h-4" /> Review My Portfolio
               </Link>
-              <a href="/Adeyemi_Olusola_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex h-10 w-full sm:w-auto items-center justify-center gap-2 rounded-lg border border-border bg-background px-6 text-sm font-medium transition-all hover:bg-muted hover:text-foreground">
-                <Download className="w-4 h-4" /> Contact / Resume
+              <a href="/Adeyemi_Olusola_Resume.pdf" download="Adeyemi_Olusola_Resume.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex h-10 w-full sm:w-auto items-center justify-center gap-2 rounded-lg border border-border bg-background px-6 text-sm font-medium transition-all hover:bg-muted hover:text-foreground">
+                <Download className="w-4 h-4" /> Download Resume
               </a>
             </div>
           </FadeUp>
@@ -104,7 +101,7 @@ export default async function Home() {
         <section id="projects" className="py-24 px-6 lg:px-20 max-w-[1440px] mx-auto">
           <FadeUp className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
-              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">// latest work</div>
+              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">{"// latest work"}</div>
               <h2 className="text-3xl font-bold text-foreground tracking-tight">Featured Engineering Projects</h2>
             </div>
             <Link href="/projects" className="hidden sm:flex font-mono text-sm font-medium text-muted-foreground items-center gap-2 hover:text-foreground transition-colors">
@@ -158,7 +155,7 @@ export default async function Home() {
         <section id="about" className="border-t border-border bg-background py-24 px-6 lg:px-20">
           <div className="max-w-[1440px] mx-auto">
             <FadeUp className="mb-14">
-              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">// about me</div>
+              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">{"// about me"}</div>
               <h2 className="text-3xl font-bold text-foreground tracking-tight">Career Profile & Expertise</h2>
             </FadeUp>
 
@@ -201,7 +198,7 @@ export default async function Home() {
 
             {/* TIMELINE */}
             <FadeUp className="mb-12">
-              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">// work history</div>
+              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-3">{"// work history"}</div>
               <h3 className="text-2xl font-bold text-foreground tracking-tight">Engineering Journey</h3>
             </FadeUp>
 
@@ -252,12 +249,12 @@ export default async function Home() {
         <section id="contact" className="border-t border-border bg-card">
           <div className="py-16 lg:py-24 px-6 lg:px-20 max-w-[1440px] mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
             <FadeUp className="contact-left">
-              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-4">// get in touch</div>
+              <div className="font-mono text-xs font-medium text-accent tracking-[0.12em] uppercase mb-4">{"// get in touch"}</div>
               <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight leading-[1.15] mb-5">
-                Let's Build Something<br/><span className="text-accent">Exceptional.</span>
+                Let&apos;s Build Something<br/><span className="text-accent">Exceptional.</span>
               </h3>
               <p className="text-[14px] text-muted-foreground leading-relaxed mb-10 max-w-md">
-                Whether you're looking for a senior engineering hire, a technical co-founder, or want to discuss a contract engagement — I'm open to conversation. Expect a reply within 24 hours.
+                Whether you&apos;re looking for a senior engineering hire, a technical co-founder, or want to discuss a contract engagement — I&apos;m open to conversation. Expect a reply within 24 hours.
               </p>
               <div className="flex flex-col gap-4">
                 <a href={`mailto:${info.email}`} className="flex items-center gap-3.5 p-3.5 border border-border rounded-md cursor-pointer hover:bg-muted/50 transition-colors group">

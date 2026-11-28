@@ -7,7 +7,7 @@ interface Result {
 export function ResultsGrid({ results, data }: { results?: Result[], data?: string }) {
   let parsedResults: Result[] = [];
   if (data) {
-    try { parsedResults = JSON.parse(data); } catch (e) {}
+    try { parsedResults = JSON.parse(data); } catch {}
   } else if (results) {
     parsedResults = results;
   }

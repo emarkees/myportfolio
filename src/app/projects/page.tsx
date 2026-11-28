@@ -1,8 +1,7 @@
-import { ArrowLeft, ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Play } from "lucide-react";
 import Link from "next/link";
 import { FadeUp } from "@/components/ui/fade-up";
 import { getAllProjects } from "@/lib/mdx";
-import { siteData } from "@/config/site-data";
 
 export default async function ProjectsArchive() {
   const projects = await getAllProjects();
@@ -15,7 +14,7 @@ export default async function ProjectsArchive() {
         {/* PROJECTS GRID */}
         <div className="max-w-[1440px] mx-auto px-6 lg:px-20 py-16 pb-24">
           <FadeUp className="mb-8">
-            <div className="font-mono text-[11px] font-medium text-accent tracking-[0.12em] uppercase mb-3">// all projects</div>
+            <div className="font-mono text-[11px] font-medium text-accent tracking-[0.12em] uppercase mb-3">{"// all projects"}</div>
             <h2 className="text-3xl font-bold text-foreground tracking-tight">Complete Engineering Archive</h2>
           </FadeUp>
           

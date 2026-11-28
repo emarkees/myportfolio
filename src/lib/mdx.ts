@@ -9,7 +9,13 @@ export interface ProjectFrontmatter {
   techStack: string[];
   githubLink?: string;
   liveDemo?: string;
-  [key: string]: any; // Allow other properties like status, role, timeline for backward compatibility with our existing mock files
+  status?: string;
+  role?: string;
+  timeline?: string;
+  teamSize?: string;
+  domain?: string;
+  pdfUrl?: string;
+  [key: string]: string | string[] | undefined;
 }
 
 export interface Project {

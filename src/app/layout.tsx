@@ -29,8 +29,12 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
+      suppressHydrationWarning
     >
-      <body className="min-h-screen bg-background text-foreground font-sans selection:bg-accent/20 flex flex-col">
+      <body
+        className="min-h-screen bg-background text-foreground font-sans selection:bg-accent/20 flex flex-col"
+        suppressHydrationWarning
+      >
         <VisitorTracker />
         <Navbar />
         <div className="flex-1">

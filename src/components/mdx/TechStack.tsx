@@ -8,7 +8,7 @@ interface TechGroup {
 export function TechStack({ groups, data }: { groups?: TechGroup[], data?: string }) {
   let parsedGroups: TechGroup[] = [];
   if (data) {
-    try { parsedGroups = JSON.parse(data); } catch (e) {}
+    try { parsedGroups = JSON.parse(data); } catch {}
   } else if (groups) {
     parsedGroups = groups;
   }

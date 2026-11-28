@@ -1,90 +1,89 @@
 export const siteData = {
   personalInfo: {
     name: "Adeyemi Olusola",
-    title: "Full-Stack Software Engineer & Cloud Architect",
+    title: "Full-Stack Software Engineer & Cloud Specialist",
     email: "olusolaadeyemi8@gmail.com",
     location: "Lagos, Nigeria · UTC+1",
-    availability: "Available — Open to roles",
+    availability: "Available — Open to work",
     github: "github.com/emarkeees",
     linkedin: "linkedin.com/in/eadeyemi",
-    roles: ["Full-Stack Software Engineer", "Cloud Architect", "DevOps Specialist"],
-    heroDescription: "Engineering high availability, cloud native systems at scale. Deep expertise in **TypeScript**, **Go**, and **Node.js** — paired with battle-tested experience on **AWS**, Kubernetes, and Terraform. I design backend architectures and CI/CD pipelines that don't break at 3AM.",
+    roles: ["Full-Stack Mobile & Desktop Software Engineer", "MLOP", "Technical Mentor"],
+    heroDescription: "Crafting modern, high-performance web applications with clean user interfaces and resilient architectures. Deep expertise in **React**, **JavaScript**, **TypeScript**, and **Tailwind CSS** — paired with hands-on experience across backend ecosystems like **Go**, **Node.js**, and **Laravel**.",
     aboutParagraphs: [
-      "I'm a **Full-Stack Software Engineer** and **Cloud Architect** with 4+ years of experience building and scaling distributed systems. I specialize in designing resilient backend architectures, cloud-native infrastructure, and end-to-end DevOps pipelines that serve millions of users.",
-      "My engineering philosophy centers on **operational simplicity** systems should be as easy to understand, debug, and extend as they are to build. I take ownership from the first line of code to production observability.",
-      "Previously at fintech startups and enterprise logistics companies, I've led infrastructure migrations from bare-metal to multi-cloud Kubernetes clusters, designed event-driven data pipelines processing 2M+ events/day, and built CI/CD systems that deploy 100+ times a week without drama."
+      "I'm a **Full-Stack Software Engineer** passionate about building intuitive, performant web applications that deliver exceptional user experiences and measurable business impact.",
+      "My engineering philosophy centers on **clean code, developer experience, and high reliability**. Whether building client-facing web apps, optimizing frontend performance by 20%+, or conducting deep technical code reviews, I thrive on delivering clean, maintainable systems.",
+      "In addition to engineering web platforms, I actively mentor emerging developers at **Microverse**, helping students build strong technical foundations, establish effective debugging strategies, and maintain long-term momentum in their software engineering journeys."
     ]
   },
   stats: [
-    { value: "4+", label: "Years of Experience" },
-    { value: "3+", label: "Systems Deployed" },
-    { value: "2×", label: "Cloud Certifications" },
-    { value: "TS · Go . Laravel . NodeJs", label: "Core Tech Stack" }
+    { value: "4+", label: "Years of Professional Experience" },
+    { value: "20+", label: "Mentees Guided" },
+    { value: "99.9%", label: "Client Satisfaction Rate" },
+    { value: "2×", label: "Cloud Certifications" }
   ],
   archive: {
     headerStats: [
-      { value: "5", symbol: "×", label: "Production Deploys" },
-      { value: "3", symbol: "+", label: "Open Source" }
+      { value: "10", symbol: "+", label: "Projects Completed" },
+      { value: "20", symbol: "+", label: "Mentees Guided" }
     ],
     filterTabs: [
-      { name: "Production", count: 8 },
-      { name: "Open Source", count: 3 },
-      { name: "Cloud / Infra", count: 5 },
-      { name: "Full-Stack", count: 6 },
-      { name: "DevOps", count: 2 }
+      { name: "All", count: 10 },
+      { name: "Frontend", count: 6 },
+      { name: "Full-Stack", count: 4 },
+      { name: "Open Source / Mentorship", count: 2 }
     ]
   },
   resume: {
     experience: [
       {
+        id: "ecotrack",
+        role: "Full-Stack Developer",
+        company: "EcoTrack Technologies",
+        location: "Remote",
+        timeline: "July 2024 — Present",
+        description: "Developed the EcoTrack web, admin, and mobile applications within a Turborepo monorepo for municipal waste operations, resident identity verification (NIN/LASRRA & OTP onboarding), automated waste billing, pickup scheduling, and an EcoToken recycling reward ledger, backed by a Go (Chi) and PostgreSQL API.",
+        technologies: ["Next.js", "React Native", "Expo", "TypeScript", "Go", "Chi", "PostgreSQL", "Turborepo", "Tailwind CSS"]
+      },
+      {
         id: "flowmart",
-        role: "Lead Engineer & Cloud Architect",
-        company: "FlowMart — RCCG Kingdom Hack 3.0",
+        role: "Senior Dev Engineer",
+        company: "FlowMart",
         location: "Lagos (Remote)",
         timeline: "2025 — Ongoing",
         description: "Built a unified commerce & last-mile delivery PWA at the RCCG Global Kingdom Hack 3.0. The platform connects buyers, vendors, and riders in Redemption City with real-time GPS tracking, escrow payments, and offline-first PWA architecture.",
         technologies: ["React 19", "TypeScript", "Node.js", "PostgreSQL", "Socket.io", "Redis", "Paystack"]
       },
-      // {
-      //   id: "finedge",
-      //   role: "Backend Engineer & DevOps Lead",
-      //   company: "FinEdge Payments",
-      //   location: "Lagos",
-      //   timeline: "2021 — 2023",
-      //   description: "Built the core transaction processing engine handling 2M+ daily payment events. Migrated monolithic infrastructure to Docker/Kubernetes. Established the team's CI/CD culture with GitHub Actions and ArgoCD.",
-      //   technologies: ["Node.js", "PostgreSQL", "Kubernetes", "Terraform"]
-      // },
       {
-        id: "logicore",
-        role: "Full-Stack Developer",
-        company: "LogiCore Systems",
-        location: "Lagos",
-        timeline: "2019 — 2021",
-        description: "Developed the core freight tracking dashboard and REST API serving logistics operations across 12 African markets. First engineering hire — set up initial CI pipelines, staging environments, and code review culture.",
-        technologies: ["React", "Node.js", "MongoDB", "AWS EC2"]
+        id: "microverse",
+        role: "Technical Mentor & Code Reviewer",
+        company: "Microverse",
+        location: "Remote",
+        timeline: "April 2023 — Present",
+        description: "Mentored junior web developers through technical code reviews and direct technical support. Proposed key improvements to code organization that increased code quality and overall performance by 20%. Advised 20+ students on goal-setting, motivation, and technical longevity.",
+        technologies: ["JavaScript", "React.js", "Code Review", "Mentorship", "Git/GitHub"]
       },
       {
-        id: "techbridge",
-        role: "Junior Software Engineer",
-        company: "TechBridge Consulting",
-        location: "Lagos",
-        timeline: "2018 — 2019",
-        description: "Built internal tooling and automated reporting dashboards for enterprise clients. Introduced Python scripting to replace manual data processing workflows, saving 40+ engineering hours per month.",
-        technologies: ["Python", "Django", "MySQL", "Linux"]
+        id: "igate",
+        role: "Junior Developer",
+        company: "IGATE",
+        location: "Lagos, Nigeria",
+        timeline: "August 2022 — March 2023",
+        description: "Delivered high-quality web applications using React.js, JavaScript, HTML, and Tailwind CSS while maintaining a 95% client satisfaction rate. Reduced issue resolution time by 20% through efficient debugging workflows and collaborative problem-solving.",
+        technologies: ["React.js", "JavaScript", "HTML5", "Tailwind CSS", "CSS3", "Debugging"]
       }
     ],
     education: [
       {
         degree: "B.Sc. Forestry and Wildlife Management",
-        institution: "Federal University of Agriculture, Abeokuta",
+        institution: "Federal University of Agriculture, Abeokuta (FUNAAB)",
         timeline: "2014 — 2019"
       }
     ],
     certifications: [
-      "AWS Certified Solutions Architect – Associate (SAA)",
-      "AWS Certified Developer – Associate (DVA)",
-      "Certified Kubernetes Administrator (CKA)",
-      "Google Cloud Associate Cloud Engineer (GCP ACE)"
+      "AWS Certified Solutions Architect – Associate (SAA) in view",
+      // "AWS Certified Developer – Associate (DVA)",
+      // "Certified Kubernetes Administrator (CKA)",
+      // "Google Cloud Associate Cloud Engineer (GCP ACE)"
     ]
   }
 };
