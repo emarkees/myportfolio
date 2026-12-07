@@ -82,11 +82,10 @@ const resume = {
       role: "Full-Stack Developer",
       timeline: "2024 – Present",
       bullets: [
-        "Built and maintained 4 TypeScript applications and services (Next.js web, Vite admin portal, React Native Expo mobile app, billing service) inside a unified Turborepo monorepo.",
-        "Implemented 3-step mobile resident onboarding (LASRRA/NIN identity verification, OTP gating), waste billing, and pickup scheduling flows in React Native.",
-        "Engineered Go (Chi) and PostgreSQL (pgx) REST APIs with JWT auth, RBAC, Dockerized deployments, and 14 ACID-compliant migrations powering billing splits and double-entry EcoToken ledgers.",
+        "Built and maintained 4 TypeScript applications (Next.js web, Vite admin portal, React Native Expo mobile app, billing service) inside a unified Turborepo monorepo.",
+        "Architected Go (Chi) REST APIs with PostgreSQL (pgx), JWT authentication, RBAC middleware, Docker containers, and 14 ACID SQL migrations powering billing splits and double-entry EcoToken ledgers.",
       ],
-      technologies: "Next.js, React Native, Expo, TypeScript, Go, Chi, PostgreSQL, Docker, Turborepo",
+      technologies: "Next.js, React Native, Expo, TypeScript, Go (Chi), PostgreSQL, Docker, Turborepo",
     },
     {
       company: "Microverse",
@@ -94,21 +93,21 @@ const resume = {
       role: "Technical Mentor & Code Reviewer (Part-Time)",
       timeline: "2023 – 2026",
       bullets: [
-        "Mentored 20+ international developers through structured pull request reviews, component refactoring, and production debugging sessions.",
-        "Enforced clean code standards, modular state management, and Git branching workflows across React and JavaScript projects.",
+        "Mentored 20+ international developers through structured pull request reviews, architecture refactoring, and production debugging across React, Redux, and Ruby on Rails codebases.",
+        "Enforced clean code standards, relational database modeling best practices, and Git branching workflows.",
       ],
-      technologies: "JavaScript, React, Redux, Git, GitHub, Code Review",
+      technologies: "JavaScript, React, Redux, Ruby on Rails, PostgreSQL, Git",
     },
     {
       company: "Independent Client Contracts",
-      location: "Remote (UK & Nigeria) — Shomby Hall & Precious Crown Foundation",
+      location: "Remote (UK & Nigeria) — Shomby Hall, Precious Crown, Ovalpro",
       role: "Full-Stack Developer (Contract)",
       timeline: "2023 – 2024",
       bullets: [
-        "Solely delivered 2 paid production client platforms: a reservation storefront for Shomby Banqueting Hall (shombyhall.co.uk, UK) and a donor management portal for Precious Crown Foundation.",
-        "Integrated 2 payment gateways (Paystack, Flutterwave) with webhook verification, Laravel Sanctum role-based API auth, and PostgreSQL schemas.",
+        "Architected Laravel (PHP) REST APIs with Sanctum token auth, role-based access control (Spatie), queued jobs, and relational PostgreSQL schemas across 3 paid client platforms.",
+        "Delivered Next.js and React frontends integrated with Paystack and Flutterwave payment gateways, server-side webhook verification, and automated database ledger persistence.",
       ],
-      technologies: "Next.js, React, TypeScript, Node.js, Laravel, PostgreSQL, Flutterwave, Paystack",
+      technologies: "Next.js, React, Laravel, PHP, PostgreSQL, TypeScript, Paystack, Flutterwave",
     },
     {
       company: "So You Think You Can Code",
@@ -116,10 +115,10 @@ const resume = {
       role: "Software Developer",
       timeline: "2022 – 2024",
       bullets: [
-        "Developed scalable web applications using React, JavaScript, HTML5, CSS3, and Tailwind CSS to improve UI consistency and maintainability.",
-        "Collaborated across engineering teams to design and ship complex frontend features on schedule.",
+        "Engineered scalable React and Tailwind CSS interfaces backed by RESTful backend endpoints, structured payload validation, and relational database persistence.",
+        "Collaborated across engineering teams to design API data contracts, state synchronization, and responsive UI architecture.",
       ],
-      technologies: "React, JavaScript, Tailwind CSS, HTML5, CSS3",
+      technologies: "React, JavaScript, Tailwind CSS, REST APIs, SQL",
     },
     {
       company: "IGATE",
@@ -128,7 +127,7 @@ const resume = {
       timeline: "2022 – 2023",
       bullets: [
         "Delivered responsive production web applications using React, JavaScript, and Tailwind CSS while maintaining a 95% client satisfaction rate.",
-        "Reduced bug resolution turnaround time by 20% by establishing systematic debugging workflows across frontend and backend teams.",
+        "Implemented client-side schema validation, auth session persistence, and systematic API debugging workflows that reduced issue turnaround time by 20%.",
       ],
       technologies: "React, JavaScript, Tailwind CSS, REST APIs",
     },
@@ -137,26 +136,47 @@ const resume = {
     {
       name: "Unity Cooperative",
       role: "Full-Stack Engineer",
-      subtitle: "Paid Contract — Cooperative Fintech Mobile App & Go Backend",
-      timeline: "",
-      bullets: [
-        "Architected a Go (Fiber v2) backend and PostgreSQL 16 database separated into 3 isolated schemas (auth, banking, audit) with double-entry accounting tables and Redis 7 idempotency locks.",
-        "Implemented production security middleware (IP rate limiting, Helmet HSTS/CSP/XSS headers, CORS, panic recovery, request ID tracing, graceful shutdown) paired with a React Native (Expo) app.",
-        "Automated Android APK/AAB release pipelines using Expo Application Services (EAS) CI/CD workflows.",
-      ],
-      technologies: "React Native, Expo, TypeScript, Go, Fiber, PostgreSQL, Redis, Docker, EAS",
+      url: "",
+      urlLabel: "",
+      bullet:
+        "Built a cooperative fintech mobile app paired with a Go backend using 3 isolated PostgreSQL schemas (auth, banking, audit), Redis idempotency locks, rate limiting, Helmet security headers, and EAS CI/CD builds.",
+      stack: "Frontend: React Native (Expo, NativeWind) | Backend: Go (Fiber v2) | Database: PostgreSQL 16, Redis 7",
+    },
+    {
+      name: "Shomby Banqueting Hall",
+      role: "Full-Stack Engineer",
+      url: "https://shombyhall.co.uk",
+      urlLabel: "shombyhall.co.uk",
+      bullet:
+        "Built and shipped a UK luxury venue reservation storefront and booking API with customizable decor packages, inquiry persistence, and technical SEO optimizations.",
+      stack: "Frontend: Next.js, TypeScript, Tailwind CSS | Backend: Laravel (PHP), Sanctum | Database: PostgreSQL",
+    },
+    {
+      name: "Precious Crown Foundation",
+      role: "Full-Stack Developer",
+      url: "https://preciouscrownsfoundation.org/",
+      urlLabel: "preciouscrownsfoundation.org",
+      bullet:
+        "Engineered a nonprofit donor management platform and admin dashboard automating recurring Flutterwave and Paystack donations with Sanctum RBAC and model observers.",
+      stack: "Frontend: React, Redux | Backend: Laravel (PHP), Sanctum | Database: PostgreSQL",
     },
     {
       name: "FlowMart",
-      role: "Lead Full-Stack Engineer",
-      subtitle: "6-Engineer Team | Commerce & Logistics PWA",
-      timeline: "2025",
-      bullets: [
-        "Led a 6-engineer team architecting a 3-mode commerce and last-mile delivery PWA (Buyer, Vendor, Rider) under a unified platform.",
-        "Engineered real-time GPS rider tracking and order notifications with Socket.IO and Redis Pub/Sub achieving <5-second location sync.",
-        "Integrated escrow-protected Paystack checkout and server-side webhook verification backed by PostgreSQL.",
-      ],
-      technologies: "React, TypeScript, Node.js, PostgreSQL, Socket.IO, Redis, Paystack, Docker",
+      role: "Lead Full-Stack Engineer (2025)",
+      url: "https://flowmart-opal.vercel.app",
+      urlLabel: "flowmart-opal.vercel.app",
+      bullet:
+        "Led a 6-engineer team building a 3-mode commerce and delivery PWA with <5-second real-time GPS rider sync via Socket.IO + Redis Pub/Sub and Paystack escrow webhook verification.",
+      stack: "Frontend: React, TypeScript, PWA | Backend: Node.js, Express, Socket.IO | Database: PostgreSQL, Redis",
+    },
+    {
+      name: "Ovalpro Services",
+      role: "Full-Stack / Frontend Developer",
+      url: "https://overproservices.com",
+      urlLabel: "overproservices.com",
+      bullet:
+        "Developed a responsive corporate services platform with streamlined service discovery, fast static asset delivery, and optimized client inquiry workflows.",
+      stack: "Frontend: React, TypeScript, Tailwind CSS | Backend/Infra: REST Inquiry Workflows",
     },
   ],
   education: [
@@ -404,13 +424,64 @@ function renderExperience() {
 }
 
 function renderProjects() {
-  renderSectionTitle("Selected Production & Client Projects");
+  renderSectionTitle("Featured Projects");
 
   resume.projects.forEach((proj, index) => {
-    checkPageBreak(80);
-    renderEntryHeader(`${proj.name} | ${proj.role}`, proj.timeline, proj.subtitle);
-    renderBullets(proj.bullets, proj.technologies);
-    doc.moveDown(index === resume.projects.length - 1 ? 0.32 : 0.25);
+    checkPageBreak(70);
+
+    const startY = doc.y;
+    const heading = `${proj.name} | ${proj.role}`;
+    if (proj.url && proj.urlLabel) {
+      doc.font(FONT_REGULAR).fontSize(10);
+      const urlWidth = doc.widthOfString(proj.urlLabel);
+      const urlX = RIGHT_MARGIN - urlWidth;
+      const lineH = doc.currentLineHeight();
+
+      doc
+        .font(FONT_BOLD)
+        .fontSize(11)
+        .fillColor(COLOR_TEXT)
+        .text(heading, LEFT_MARGIN, startY, { width: PAGE_WIDTH - urlWidth - 12 });
+      const leftEndY = doc.y;
+
+      doc
+        .font(FONT_REGULAR)
+        .fontSize(10)
+        .fillColor(COLOR_TEXT)
+        .text(proj.urlLabel, urlX, startY, {
+          width: urlWidth + 1,
+          lineBreak: false,
+          underline: true,
+        });
+      doc.link(urlX, startY, urlWidth, lineH, proj.url);
+      doc.x = LEFT_MARGIN;
+      doc.y = Math.max(leftEndY, startY + lineH);
+    } else {
+      renderEntryHeader(heading);
+    }
+
+    doc.moveDown(0.08);
+    doc
+      .font(FONT_REGULAR)
+      .fontSize(11)
+      .fillColor(COLOR_TEXT)
+      .text(`• ${proj.bullet}`, LEFT_MARGIN + 10, doc.y, {
+        width: PAGE_WIDTH - 10,
+        lineGap: 0.6,
+      });
+
+    doc
+      .font(FONT_BOLD)
+      .fontSize(10.5)
+      .fillColor(COLOR_TEXT)
+      .text("Stack: ", LEFT_MARGIN + 10, doc.y, {
+        continued: true,
+        width: PAGE_WIDTH - 10,
+      })
+      .font(FONT_REGULAR)
+      .text(proj.stack);
+
+    doc.moveDown(index === resume.projects.length - 1 ? 0.32 : 0.22);
   });
 }
 

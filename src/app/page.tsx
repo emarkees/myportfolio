@@ -37,7 +37,7 @@ export default async function Home() {
           <FadeUp className="w-full lg:w-2/3 max-w-3xl z-10 py-20">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-1.5 h-1.5 rounded-full bg-accent" />
-              <div className="font-mono text-xs font-medium text-accent tracking-[0.1em] uppercase">Full-Stack · Cloud · DevOps</div>
+              <div className="font-mono text-xs font-medium text-accent tracking-[0.1em] uppercase">Full-Stack · Mobile · AI-Native</div>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold leading-[1.08] tracking-tight mb-6">
               <span className="block">Hi, I&apos;m</span>
@@ -69,7 +69,7 @@ export default async function Home() {
             {[
               { text: info.availability, color: "bg-green-500" },
               { text: info.location, color: "bg-primary" },
-              { text: "AWS Certified · CKA Certified", color: "bg-primary" },
+              { text: "Web · Mobile · Backend APIs", color: "bg-primary" },
               { text: "Open to Remote / Relocation", color: "bg-primary" },
             ].map((badge, i) => (
               <div key={i} className="font-mono text-xs text-primary bg-card border border-border px-4 py-2.5 rounded-md flex items-center gap-3 shadow-sm">
@@ -192,7 +192,7 @@ export default async function Home() {
                   { label: "Status", value: info.availability, dot: true },
                   { label: "Location", value: info.location },
                   { label: "Work Mode", value: "Remote / Hybrid / Relocation" },
-                  { label: "Experience", value: "4+ Years Full-Stack & DevOps" },
+                  { label: "Experience", value: "4+ Years Full-Stack Engineering (Since 2022)" },
                   { label: "Certifications", value: siteData.resume.certifications.join(" · ") },
                   { label: "Education", value: siteData.resume.education.map(edu => `${edu.degree} — ${edu.institution.split(' (')[0]}`).join(" · ") },
                   { label: "Email", value: info.email, highlight: true },

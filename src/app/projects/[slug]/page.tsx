@@ -100,7 +100,7 @@ export default async function ProjectCaseStudy(props: { params: Promise<{ slug: 
                     <div className="w-3 h-3 bg-background rounded-full" />
                   </div>
                   <div className="font-mono text-xs font-medium text-green-500 tracking-[0.06em] mb-1">AVAILABLE FOR HIRE</div>
-                  <div className="text-sm text-muted-foreground mb-4">Looking for a Cloud Architect or Senior Full-Stack Engineer?</div>
+                  <div className="text-sm text-muted-foreground mb-4">Looking for a Full-Stack Software Engineer for web, mobile, or backend systems?</div>
                   <Button  className="w-full bg-green-500 hover:bg-green-600 text-background font-mono text-xs uppercase tracking-wider">
                     <Link href="/#contact">Let&apos;s Talk</Link>
                   </Button>

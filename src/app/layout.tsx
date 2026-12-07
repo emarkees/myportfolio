@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Adeyemi Olusola — Full-Stack Engineer",
-  description: "Engineering high-availability, cloud-native systems at scale.",
+  title: "Adeyemi Olusola — Full-Stack Software Engineer",
+  description: "Full-Stack Software Engineer building production web, mobile, and backend API systems.",
 };
 
 export default function RootLayout({

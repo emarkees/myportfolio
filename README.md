@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Adeyemi Olusola — Software Engineering Portfolio & ATS Resume
 
-## Getting Started
+Personal engineering portfolio and automated ATS-compliant CV generator built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, **MDX**, and **PDFKit**.
 
-First, run the development server:
+- **Live Portfolio:** [adeyemidev.vercel.app](https://adeyemidev.vercel.app)
+- **GitHub:** [github.com/emarkees](https://github.com/emarkees)
+- **LinkedIn:** [linkedin.com/in/eadeyemi](https://linkedin.com/in/eadeyemi)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Features
+
+- **Portfolio & Career Profile:** Single-source profile, measurable impact highlights, skills, experience timeline, education, and earned certifications configured in `src/config/site-data.ts`.
+- **MDX Project Case Studies:** Technical case studies stored in `content/projects/` with custom interactive components (`ResultsGrid`, `TechStack`, `FlowmartArchitecture`) and static route generation via `/projects/[slug]`.
+- **ATS-Compliant PDF Resume Generator:** `generate_resume.js` builds `public/Adeyemi_Olusola_Resume.pdf` (US Letter, 11pt Helvetica body text, single-column layout, clickable profile hyperlinks) automatically during `prebuild` or standalone execution.
+- **Static Export & CI/CD:** Configured with `output: 'export'` in `next.config.ts` and deployed to GitHub Pages via `.github/workflows/deploy.yml`.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, Static Export), React 19, TypeScript
+- **Styling & UI:** Tailwind CSS v4, Framer Motion, Lucide Icons
+- **Content & PDF:** `next-mdx-remote`, `gray-matter`, `pdfkit`
+- **Tooling:** ESLint 9, TypeScript 5, GitHub Actions
+
+## Project Structure
+
+```text
+├── .github/workflows/deploy.yml   # GitHub Pages build & deployment workflow
+├── content/projects/              # MDX engineering case studies
+├── public/
+│   └── Adeyemi_Olusola_Resume.pdf # Generated ATS-compliant PDF resume
+├── src/
+│   ├── app/                       # App Router pages (Home, /projects, /projects/[slug])
+│   ├── components/                # Layout, UI, contact form, and MDX components
+│   ├── config/site-data.ts        # Portfolio profile, impact highlights, and timeline data
+│   └── lib/mdx.ts                 # MDX loader and frontmatter parser
+├── generate_resume.js             # PDFKit ATS resume generator
+└── next.config.ts                 # Static export configuration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Local Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Install dependencies and start the development server:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+### Regenerate the ATS Resume PDF
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+node generate_resume.js
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This outputs an updated `public/Adeyemi_Olusola_Resume.pdf` (also executed automatically via the `prebuild` script before `npm run build`).
 
-## Deploy on Vercel
+### Build & Quality Checks
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
