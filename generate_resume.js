@@ -26,7 +26,7 @@ const doc = new PDFDocument({
     Author: "Adeyemi Olusola",
     Subject: "Full-Stack Software Engineer Resume",
     Keywords:
-      "Full-Stack Software Engineer, React, Next.js, React Native, Expo, TypeScript, JavaScript, Go, Chi, Node.js, Laravel, PostgreSQL, Docker, AWS, CI/CD",
+      "Full-Stack Software Engineer, React, Next.js, React Native, Expo, TypeScript, JavaScript, Go, Chi, Fiber, Node.js, Laravel, PostgreSQL, Redis, Docker, CI/CD",
   },
 });
 
@@ -54,108 +54,124 @@ const resume = {
     name: "Adeyemi Olusola",
     headline: "Full-Stack Software Engineer",
     email: "olusolaadeyemi8@gmail.com",
-    phone: "+234 705 861 9121",
+    phone: "+234 812 402 9219",
     location: "Lagos, Nigeria",
     linkedin: "https://linkedin.com/in/eadeyemi",
     github: "https://github.com/emarkees",
     portfolio: "https://adeyemidev.vercel.app",
   },
   summary:
-    "Full-Stack Software Engineer with 4+ years of experience building and maintaining production web, mobile, and backend API systems. Focused on delivering reliable, revenue-generating software with React, Next.js, React Native, TypeScript, Go, Node.js, Laravel, PostgreSQL, and Docker.",
+    "Full-Stack Software Engineer with 4+ years of production experience (since 2022) building and scaling web, mobile, and backend API systems, currently advancing in AI-native software engineering. Skilled in React, Next.js, React Native, TypeScript, Go, Ruby on Rails, Python, Node.js, Laravel, PostgreSQL, and Docker.",
+  impact: [
+    "Built and maintained 4 production applications (web, admin portal, React Native mobile app, billing service) in a Turborepo monorepo at EcoTrack, backed by a Go (Chi) API and 14 relational PostgreSQL migrations.",
+    "Delivered 3 paid production client platforms across the UK and Nigeria (shombyhall.co.uk, Precious Crown Foundation, Unity Cooperative) with Paystack/Flutterwave webhooks, RBAC, and double-entry ledgers.",
+    "Engineered real-time GPS rider tracking and order notifications (<5-second sync) using Socket.IO and Redis Pub/Sub alongside a 6-engineer team on FlowMart.",
+    "Mentored 20+ software engineers via structured pull request reviews at Microverse; maintained a 95% client satisfaction rate and cut bug turnaround by 20% at IGATE.",
+  ],
   skills: [
-    { title: "Languages", value: "TypeScript, JavaScript, Go, Python, SQL" },
-    { title: "Frontend & Mobile", value: "React, Next.js, React Native, Expo, Redux Toolkit, Tailwind CSS" },
-    { title: "Backend & APIs", value: "Node.js, Express, Go (Chi, Gin), Laravel, RESTful APIs, Socket.IO" },
-    { title: "Cloud & DevOps", value: "Docker, AWS, GitHub Actions, CI/CD, Linux, Git" },
+    { title: "Languages & AI", value: "TypeScript, JavaScript, Go, Ruby, Python (AI Engineering), PHP, SQL" },
+    { title: "Frontend & Mobile", value: "React, Next.js, React Native, Expo, Redux, Tailwind CSS, HTML5, CSS3" },
+    { title: "Backend & APIs", value: "Go (Chi, Fiber), Node.js, Express, Ruby on Rails, Laravel, RESTful APIs, Socket.IO" },
+    { title: "Cloud & DevOps", value: "Docker, GitHub Actions, EAS CI/CD, Linux, Git" },
     { title: "Databases", value: "PostgreSQL, MySQL, MongoDB, Redis" },
   ],
   experience: [
     {
       company: "EcoTrack Technologies",
-      location: "Remote",
+      location: "Remote | Technology & Waste Management Platform",
       role: "Full-Stack Developer",
-      timeline: "Jul 2023 – Present",
+      timeline: "2024 – Present",
       bullets: [
-        "Engineered 4 production-ready applications and services (web, admin portal, mobile app, and billing service) in a Turborepo TypeScript monorepo to digitize municipal waste billing and fleet operations.",
-        "Built mobile resident onboarding with LASRRA/NIN identity verification, OTP authentication gating, billing, profile management, and pickup scheduling in React Native (Expo).",
-        "Architected Go (Chi) and PostgreSQL (pgx) backend services with JWT auth, Docker, and 14 relational migrations supporting RBAC, automated 70%/7.5%/22.5% billing split rules, and double-entry EcoToken ledgers.",
-        "Standardized shared UI primitives and state workflows across Next.js, React, and Tailwind CSS to accelerate cross-platform feature delivery.",
+        "Built and maintained 4 TypeScript applications and services (Next.js web, Vite admin portal, React Native Expo mobile app, billing service) inside a unified Turborepo monorepo.",
+        "Implemented 3-step mobile resident onboarding (LASRRA/NIN identity verification, OTP gating), waste billing, and pickup scheduling flows in React Native.",
+        "Engineered Go (Chi) and PostgreSQL (pgx) REST APIs with JWT auth, RBAC, Dockerized deployments, and 14 ACID-compliant migrations powering billing splits and double-entry EcoToken ledgers.",
       ],
       technologies: "Next.js, React Native, Expo, TypeScript, Go, Chi, PostgreSQL, Docker, Turborepo",
     },
     {
       company: "Microverse",
       location: "Remote",
-      role: "Technical Mentor & Code Reviewer",
-      timeline: "Apr 2023 – Present",
+      role: "Technical Mentor & Code Reviewer (Part-Time)",
+      timeline: "2023 – 2026",
       bullets: [
-        "Mentored 20+ international software engineers through structured technical code reviews, architecture guidance, and production debugging workflows.",
-        "Proposed code organization and refactoring improvements across student projects that increased overall code quality and application performance by 20%.",
-        "Enforced engineering standards across pull requests in JavaScript, React, Git workflows, and automated testing.",
+        "Mentored 20+ international developers through structured pull request reviews, component refactoring, and production debugging sessions.",
+        "Enforced clean code standards, modular state management, and Git branching workflows across React and JavaScript projects.",
       ],
-      technologies: "JavaScript, React, Git, GitHub, Code Review",
+      technologies: "JavaScript, React, Redux, Git, GitHub, Code Review",
     },
     {
-      company: "BridgeCredit Limited",
-      location: "Lagos, Nigeria",
-      role: "Operational Risk Officer",
-      timeline: "Apr 2020 – 2025",
+      company: "Independent Client Contracts",
+      location: "Remote (UK & Nigeria) — Shomby Hall & Precious Crown Foundation",
+      role: "Full-Stack Developer (Contract)",
+      timeline: "2023 – 2024",
       bullets: [
-        "Audited loan reconciliation workflows and validated financial transactions across client accounts to protect ledger accuracy and operational compliance.",
-        "Automated recurring reconciliation reporting using SQL, Excel, and Google Sheets, reducing manual discrepancy checks.",
-        "Partnered directly with software engineering teams to triage, reproduce, and resolve operational platform defects.",
+        "Solely delivered 2 paid production client platforms: a reservation storefront for Shomby Banqueting Hall (shombyhall.co.uk, UK) and a donor management portal for Precious Crown Foundation.",
+        "Integrated 2 payment gateways (Paystack, Flutterwave) with webhook verification, Laravel Sanctum role-based API auth, and PostgreSQL schemas.",
       ],
-      technologies: "SQL, Excel, Google Sheets",
+      technologies: "Next.js, React, TypeScript, Node.js, Laravel, PostgreSQL, Flutterwave, Paystack",
+    },
+    {
+      company: "So You Think You Can Code",
+      location: "Remote",
+      role: "Software Developer",
+      timeline: "2022 – 2024",
+      bullets: [
+        "Developed scalable web applications using React, JavaScript, HTML5, CSS3, and Tailwind CSS to improve UI consistency and maintainability.",
+        "Collaborated across engineering teams to design and ship complex frontend features on schedule.",
+      ],
+      technologies: "React, JavaScript, Tailwind CSS, HTML5, CSS3",
     },
     {
       company: "IGATE",
       location: "Lagos, Nigeria",
       role: "Frontend Developer",
-      timeline: "Aug 2022 – Mar 2023",
+      timeline: "2022 – 2023",
       bullets: [
         "Delivered responsive production web applications using React, JavaScript, and Tailwind CSS while maintaining a 95% client satisfaction rate.",
-        "Reduced bug resolution turnaround time by 20% by establishing systematic debugging workflows and collaborating closely with UI/UX and backend engineers.",
+        "Reduced bug resolution turnaround time by 20% by establishing systematic debugging workflows across frontend and backend teams.",
       ],
       technologies: "React, JavaScript, Tailwind CSS, REST APIs",
     },
   ],
   projects: [
     {
+      name: "Unity Cooperative",
+      role: "Full-Stack Engineer",
+      subtitle: "Paid Contract — Cooperative Fintech Mobile App & Go Backend",
+      timeline: "",
+      bullets: [
+        "Architected a Go (Fiber v2) backend and PostgreSQL 16 database separated into 3 isolated schemas (auth, banking, audit) with double-entry accounting tables and Redis 7 idempotency locks.",
+        "Implemented production security middleware (IP rate limiting, Helmet HSTS/CSP/XSS headers, CORS, panic recovery, request ID tracing, graceful shutdown) paired with a React Native (Expo) app.",
+        "Automated Android APK/AAB release pipelines using Expo Application Services (EAS) CI/CD workflows.",
+      ],
+      technologies: "React Native, Expo, TypeScript, Go, Fiber, PostgreSQL, Redis, Docker, EAS",
+    },
+    {
       name: "FlowMart",
       role: "Lead Full-Stack Engineer",
       subtitle: "6-Engineer Team | Commerce & Logistics PWA",
       timeline: "2025",
       bullets: [
-        "Led architecture of a 3-in-1 commerce and last-mile delivery PWA (Buyer, Vendor, Rider modes) that earned 714+ hackathon votes at RCCG Kingdom Hack 3.0.",
+        "Led a 6-engineer team architecting a 3-mode commerce and last-mile delivery PWA (Buyer, Vendor, Rider) under a unified platform.",
         "Engineered real-time GPS rider tracking and order notifications with Socket.IO and Redis Pub/Sub achieving <5-second location sync.",
         "Integrated escrow-protected Paystack checkout and server-side webhook verification backed by PostgreSQL.",
       ],
       technologies: "React, TypeScript, Node.js, PostgreSQL, Socket.IO, Redis, Paystack, Docker",
     },
-    {
-      name: "Shomby Banqueting Hall",
-      role: "Full-Stack Engineer",
-      subtitle: "Production Client Platform — Manchester, UK (shombyhall.co.uk)",
-      timeline: "2024",
-      bullets: [
-        "Built and shipped the production digital storefront and event reservation platform for a UK luxury banqueting venue to streamline client booking inquiries.",
-        "Implemented responsive venue capacity and decor package flows alongside technical SEO optimizations for local search visibility.",
-      ],
-      technologies: "Next.js, TypeScript, Node.js, PostgreSQL, Tailwind CSS",
-    },
-    {
-      name: "Precious Crown Foundation",
-      role: "Full-Stack Developer",
-      subtitle: "Production Client System — Nonprofit Donor Management",
-      timeline: "2024",
-      bullets: [
-        "Built a production donor management platform with dedicated donor and administrative dashboards to automate fundraising operations.",
-        "Integrated Flutterwave and Paystack recurring donation pipelines protected by Laravel Sanctum role-based API authentication.",
-      ],
-      technologies: "Laravel, React, PostgreSQL, Flutterwave, Paystack, REST APIs",
-    },
   ],
   education: [
+    {
+      school: "Learn2Earn — AI-Native Software Engineering Program",
+      degree: "2-Year Project-Based AI & Full-Stack Engineering Fellowship",
+      location: "Lagos, Nigeria",
+      timeline: "2026 – Present",
+    },
+    {
+      school: "Microverse — Full-Stack Web Development Program",
+      degree: "Full-Stack Web Development (JavaScript, React, Redux, Ruby on Rails)",
+      location: "San Francisco, CA (Remote)",
+      timeline: "2023 – 2024",
+    },
     {
       school: "Federal University of Agriculture, Abeokuta (FUNAAB)",
       degree: "Bachelor of Science (B.Sc.), Forestry and Wildlife Management",
@@ -164,9 +180,11 @@ const resume = {
     },
   ],
   certifications: [
-    "AWS Certified Solutions Architect – Associate (In View)",
-    "JavaScript Algorithms and Data Structures – freeCodeCamp",
-    "Responsive Web Design – freeCodeCamp",
+    "Microverse Full-Stack Modules: Ruby on Rails, React & Redux, JavaScript — Microverse",
+    "JavaScript Algorithms & Data Structures; Responsive Web Design — freeCodeCamp",
+  ],
+  publications: [
+    "A Journey of Growth and Impact",
   ],
 };
 
@@ -195,33 +213,74 @@ function renderHeader() {
 
   doc.moveDown(0.18);
 
-  const contactLine = `${resume.personal.location} | ${resume.personal.phone} | ${resume.personal.email}`;
-  doc
-    .font(FONT_REGULAR)
-    .fontSize(10.5)
-    .fillColor(COLOR_TEXT)
-    .text(contactLine, LEFT_MARGIN, doc.y, { align: "center", width: PAGE_WIDTH });
+  const headerItems = [
+    { label: resume.personal.location },
+    { label: resume.personal.phone },
+    { label: resume.personal.email, url: `mailto:${resume.personal.email}` },
+    { label: "LinkedIn", url: resume.personal.linkedin },
+    { label: "GitHub", url: resume.personal.github },
+    { label: "Portfolio", url: resume.personal.portfolio },
+  ];
+  const separator = "  |  ";
+  let headerFontSize = 10;
+  const measureTotalWidth = (fontSize) => {
+    doc.font(FONT_REGULAR).fontSize(fontSize);
+    const sepW = doc.widthOfString(separator);
+    return headerItems.reduce(
+      (sum, item, idx) =>
+        sum + doc.widthOfString(item.label) + (idx < headerItems.length - 1 ? sepW : 0),
+      0
+    );
+  };
+  while (headerFontSize > 8 && measureTotalWidth(headerFontSize) > PAGE_WIDTH) {
+    headerFontSize -= 0.5;
+  }
 
-  const linksLine = `LinkedIn: ${resume.personal.linkedin} | GitHub: ${resume.personal.github} | Portfolio: ${resume.personal.portfolio}`;
-  doc
-    .font(FONT_REGULAR)
-    .fontSize(10)
-    .fillColor(COLOR_TEXT)
-    .text(linksLine, LEFT_MARGIN, doc.y, { align: "center", width: PAGE_WIDTH });
+  doc.font(FONT_REGULAR).fontSize(headerFontSize).fillColor(COLOR_TEXT);
+  const sepWidth = doc.widthOfString(separator);
+  const totalHeaderWidth = measureTotalWidth(headerFontSize);
+  let currentX = LEFT_MARGIN + (PAGE_WIDTH - totalHeaderWidth) / 2;
+  const lineY = doc.y;
+  const lineHeight = doc.currentLineHeight();
 
-  doc.moveDown(0.5);
+  headerItems.forEach((item, idx) => {
+    const labelWidth = doc.widthOfString(item.label);
+    const isLink = Boolean(item.url);
+    doc.text(item.label, currentX, lineY, {
+      width: labelWidth + 1,
+      lineBreak: false,
+      underline: isLink && item.label !== resume.personal.email,
+    });
+    if (isLink) {
+      doc.link(currentX, lineY, labelWidth, lineHeight, item.url);
+    }
+    currentX += labelWidth;
+
+    if (idx < headerItems.length - 1) {
+      doc.text(separator, currentX, lineY, {
+        width: sepWidth + 1,
+        lineBreak: false,
+        underline: false,
+      });
+      currentX += sepWidth;
+    }
+  });
+
+  doc.x = LEFT_MARGIN;
+  doc.y = lineY + lineHeight;
+  doc.moveDown(0.3);
 }
 
 function renderSectionTitle(title) {
-  checkPageBreak(55);
+  checkPageBreak(45);
 
   doc
     .font(FONT_BOLD)
-    .fontSize(12.5)
+    .fontSize(12)
     .fillColor(COLOR_TEXT)
     .text(title.toUpperCase(), LEFT_MARGIN, doc.y, { width: PAGE_WIDTH });
 
-  doc.moveDown(0.1);
+  doc.moveDown(0.06);
   doc
     .strokeColor("#000000")
     .lineWidth(0.75)
@@ -229,7 +288,7 @@ function renderSectionTitle(title) {
     .lineTo(RIGHT_MARGIN, doc.y)
     .stroke();
 
-  doc.moveDown(0.35);
+  doc.moveDown(0.22);
 }
 
 function checkPageBreak(requiredSpace = 40) {
@@ -244,14 +303,16 @@ function renderEntryHeader(heading, timeline, subtitle) {
     .font(FONT_BOLD)
     .fontSize(11)
     .fillColor(COLOR_TEXT)
-    .text(heading, LEFT_MARGIN, startY, { width: PAGE_WIDTH - 135 });
+    .text(heading, LEFT_MARGIN, startY, { width: timeline ? PAGE_WIDTH - 135 : PAGE_WIDTH });
   const leftEndY = doc.y;
 
-  doc
-    .font(FONT_REGULAR)
-    .fontSize(10.5)
-    .fillColor(COLOR_TEXT)
-    .text(timeline, LEFT_MARGIN, startY, { align: "right", width: PAGE_WIDTH });
+  if (timeline) {
+    doc
+      .font(FONT_REGULAR)
+      .fontSize(10.5)
+      .fillColor(COLOR_TEXT)
+      .text(timeline, LEFT_MARGIN, startY, { align: "right", width: PAGE_WIDTH });
+  }
   doc.y = Math.max(leftEndY, doc.y);
 
   if (subtitle) {
@@ -262,24 +323,24 @@ function renderEntryHeader(heading, timeline, subtitle) {
       .text(subtitle, LEFT_MARGIN, doc.y, { width: PAGE_WIDTH });
   }
 
-  doc.moveDown(0.18);
+  doc.moveDown(0.1);
 }
 
 function renderBullets(bullets, technologies) {
   bullets.forEach((bulletText) => {
-    checkPageBreak(22);
+    checkPageBreak(18);
     doc
       .font(FONT_REGULAR)
       .fontSize(11)
       .fillColor(COLOR_TEXT)
       .text(`• ${bulletText}`, LEFT_MARGIN + 10, doc.y, {
         width: PAGE_WIDTH - 10,
-        lineGap: 1.5,
+        lineGap: 0.6,
       });
   });
 
   if (technologies) {
-    checkPageBreak(18);
+    checkPageBreak(16);
     doc
       .font(FONT_BOLD)
       .fontSize(10.5)
@@ -302,17 +363,23 @@ function renderSummary() {
     .text(resume.summary, LEFT_MARGIN, doc.y, {
       align: "left",
       width: PAGE_WIDTH,
-      lineGap: 1.5,
+      lineGap: 0.8,
     });
 
-  doc.moveDown(0.55);
+  doc.moveDown(0.32);
+}
+
+function renderImpact() {
+  renderSectionTitle("Impact");
+  renderBullets(resume.impact);
+  doc.moveDown(0.32);
 }
 
 function renderSkills() {
   renderSectionTitle("Technical Skills");
 
   resume.skills.forEach((skill) => {
-    checkPageBreak(18);
+    checkPageBreak(16);
     doc
       .font(FONT_BOLD)
       .fontSize(11)
@@ -322,17 +389,17 @@ function renderSkills() {
       .text(skill.value);
   });
 
-  doc.moveDown(0.55);
+  doc.moveDown(0.32);
 }
 
 function renderExperience() {
   renderSectionTitle("Professional Experience");
 
   resume.experience.forEach((job, index) => {
-    checkPageBreak(110);
+    checkPageBreak(85);
     renderEntryHeader(`${job.role} | ${job.company}`, job.timeline, job.location);
     renderBullets(job.bullets, job.technologies);
-    doc.moveDown(index === resume.experience.length - 1 ? 0.5 : 0.45);
+    doc.moveDown(index === resume.experience.length - 1 ? 0.32 : 0.25);
   });
 }
 
@@ -340,20 +407,20 @@ function renderProjects() {
   renderSectionTitle("Selected Production & Client Projects");
 
   resume.projects.forEach((proj, index) => {
-    checkPageBreak(95);
+    checkPageBreak(80);
     renderEntryHeader(`${proj.name} | ${proj.role}`, proj.timeline, proj.subtitle);
     renderBullets(proj.bullets, proj.technologies);
-    doc.moveDown(index === resume.projects.length - 1 ? 0.5 : 0.45);
+    doc.moveDown(index === resume.projects.length - 1 ? 0.32 : 0.25);
   });
 }
 
 function renderEducation() {
   renderSectionTitle("Education");
 
-  resume.education.forEach((edu) => {
-    checkPageBreak(45);
+  resume.education.forEach((edu, index) => {
+    checkPageBreak(35);
     renderEntryHeader(edu.school, edu.timeline, `${edu.degree} | ${edu.location}`);
-    doc.moveDown(0.35);
+    doc.moveDown(index === resume.education.length - 1 ? 0.28 : 0.2);
   });
 }
 
@@ -361,12 +428,12 @@ function renderCertifications() {
   renderSectionTitle("Certifications & Technical Training");
 
   resume.certifications.forEach((cert) => {
-    checkPageBreak(18);
+    checkPageBreak(16);
     doc
       .font(FONT_REGULAR)
       .fontSize(11)
       .fillColor(COLOR_TEXT)
-      .text(`• ${cert}`, LEFT_MARGIN + 10, doc.y, { width: PAGE_WIDTH - 10, lineGap: 1.5 });
+      .text(`• ${cert}`, LEFT_MARGIN + 10, doc.y, { width: PAGE_WIDTH - 10, lineGap: 0.6 });
   });
 }
 
@@ -375,6 +442,7 @@ function renderCertifications() {
 // ------------------------------------------------------------
 renderHeader();
 renderSummary();
+renderImpact();
 renderSkills();
 renderExperience();
 renderProjects();

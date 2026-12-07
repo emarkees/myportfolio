@@ -165,6 +165,18 @@ export default async function Home() {
                   <p key={i}>{renderRichText(para)}</p>
                 ))}
 
+                <div className="pt-2 space-y-2.5 border-t border-border">
+                  <div className="font-mono text-[11px] font-medium text-accent tracking-[0.1em] uppercase">{"// measurable impact"}</div>
+                  <ul className="space-y-2 text-sm text-muted-foreground">
+                    {siteData.impactHighlights.map((item, i) => (
+                      <li key={i} className="flex items-start gap-2.5">
+                        <span className="text-accent mt-1">▸</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
                 <div className="flex flex-wrap gap-4 pt-4">
                   <a href="/Adeyemi_Olusola_Resume.pdf" target="_blank" rel="noopener noreferrer" className={buttonVariants({ className: "bg-accent text-background hover:bg-accent/90 p-5 gap-2" })}>
                     <Download className="w-4 h-4" /> Download Full Resume
@@ -182,7 +194,7 @@ export default async function Home() {
                   { label: "Work Mode", value: "Remote / Hybrid / Relocation" },
                   { label: "Experience", value: "4+ Years Full-Stack & DevOps" },
                   { label: "Certifications", value: siteData.resume.certifications.join(" · ") },
-                  { label: "Education", value: `${siteData.resume.education[0].degree} — ${siteData.resume.education[0].institution.split(' (')[0]}` },
+                  { label: "Education", value: siteData.resume.education.map(edu => `${edu.degree} — ${edu.institution.split(' (')[0]}`).join(" · ") },
                   { label: "Email", value: info.email, highlight: true },
                 ].map((fact, i) => (
                   <div key={i} className="flex items-center p-4 border-b border-border bg-card last:border-b-0">
@@ -225,7 +237,7 @@ export default async function Home() {
 
               {/* Second Column */}
               <div className="relative pl-8 border-l border-border space-y-12">
-                {siteData.resume.experience.slice(2, 4).map((job) => (
+                {siteData.resume.experience.slice(2).map((job) => (
                   <FadeUp key={job.id} className="relative">
                     <div className="absolute -left-[37px] top-1.5 w-2.5 h-2.5 rounded-full bg-background border-2 border-border" />
                     <div className="font-mono text-xs text-primary mb-2">{job.timeline}</div>
